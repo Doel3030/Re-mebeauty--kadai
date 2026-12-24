@@ -1,0 +1,91 @@
+body {
+    background-color: white;
+    color: aliceblue;
+    font-weight: bold;
+    margin: 0;
+}
+
+h1{
+    font-family: "Hiragino Sans", sans-serif;
+    font-size: clamp(18px, 4vw, 40px);
+    text-align: center;
+    color: white;
+    background-color: crimson;
+    width: auto;
+}
+
+h2{
+    font-family: "Hiragino Sans", sans-serif;
+    font-size: clamp(18px, 4vw, 40px);
+    text-align: center;
+    color: crimson;
+    width: auto;
+}
+
+img{
+    width: 80%;
+    display: block;
+    margin: 0 auto;
+}
+
+/* スクロール前・スクロール後で共通する設定 */
+.fade-up {
+    width: 80%;
+    display: block;
+    margin: 0 auto;
+
+    opacity: 0;
+    transform: translateY(50px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+/* スクロール後：表示 */
+.fade-up.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/*メイン画像の調整*/
+.main-image {
+    width: 80%;
+    display: block;
+    margin: 0 auto;
+}
+
+/*文字の調整*/
+p{
+    font-family: "Hiragino Sans", sans-serif;
+    font-size: clamp(10px, 4vw, 25px);
+    text-align: center;
+    color: rgb(247, 109, 143);
+    width: auto;
+}
+
+/* 文字を点滅させる */
+.blink {
+    animation: blink-anim 0.5s ease-in-out infinite alternate;
+}
+
+@keyframes blink-anim {
+    0% {
+        opacity: 1;
+    }
+    100% {
+        opacity: 0;
+    }
+}
+
+/*振動させる*/
+.float-y {
+  animation: floatY 3s ease-in-out infinite;
+}
+
+@keyframes floatY {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+

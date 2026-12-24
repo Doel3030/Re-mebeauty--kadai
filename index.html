@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+
+    <link rel="stylesheet" href="style.css">
+
+    <title>Re:me beauty</title>
+</head>
+
+<body>
+<h1>自分のことは後回し…<br>そんな私がたったの”ワンプッシュ”で潤い肌に</h1>
+<img src="img/比較.png" class="fade-up" alt="比較画像" style="margin-bottom: 16px;">
+<img src="img/中間課題①_001.png" class="fade-up" alt="漫画1ページ目">
+<img src="img/中間課題①_002.png" class="fade-up" alt="漫画2ページ目">
+<img src="img/中間課題①_003.png" class="fade-up" alt="漫画3ページ目">
+<h2 class="fade-up">こんなお悩みありませんか？</h2>
+<img src="img/nauami.gif" class="fade-up" alt="肌質に悩む女性" style="margin-bottom: 20px;">
+<p class="fade-up">「忙しくてスキンケアなんて気にしてる暇ない…」</p>
+<p class="fade-up">「実年齢より年上に見られる…」</p>
+<p class="fade-up">「敏感肌だから新しい美容液を試すのが怖い…」</p>
+<h2 class="fade-up" style="margin-top: 20px; margin-bottom: 20px;">そんなあなたに</h2>
+<img src="img/yajirushi.png" class="fade-up" alt="矢印">
+<img src="img/中間課題①_004.png" class="fade-up" alt="漫画4ページ目">
+<img src="img/中間課題①_005.png"  alt="漫画5ページ目">
+<img src="img/中間課題①_006.png" alt="漫画6ページ目">
+
+<p class="fade-up">"Re:me beauty"は忙しくて自分のことなんて後回し…<br>そんな女性へたったの"ワンプッシュ"で変わることができる美容液です</p>
+<img src="img/スプレー.gif" class="fade-up" alt="スプレーを吹きかける女性" style="margin-top: 8px;">
+<h2 class="blink">たったのこれだけ！</h2>
+<p>しかも皮膚科医監修なので敏感肌でも超安心♪</p>
+<img src="img/皮膚科医風モデルの保湿スプレー紹介.png" class="fade-up" alt="皮膚科医風モデルの保湿スプレー紹介" style="margin-bottom: 25px;">
+<img src="img/中間課題①_007.png" class="fade-up" alt="漫画7ページ目">
+<img src="img/中間課題①_008.png" class="fade-up" alt="漫画8ページ目">
+
+<a href="#" class="fade-up float-y">
+<img src="img/btn.png" class="fade-up" alt="購入ボタン" style="margin-top: 10px;">
+</a>
+
+<!-- スクロールアニメーション -->
+<script>
+const targets = document.querySelectorAll('.fade-up');
+
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add('show');
+        }
+    });
+}, {
+    threshold: 0.2
+});
+
+targets.forEach(target => {
+    observer.observe(target);
+});
+</script>
+
+</body>
+</html>
